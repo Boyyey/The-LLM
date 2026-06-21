@@ -1,6 +1,6 @@
 # Arabic Tiny LLM
 
-A 50-70 million parameter Arabic language model trained on philosophical, religious, and academic texts. This project demonstrates building a complete LLM pipeline from scratch, including data processing, tokenization, model architecture, training, and inference.
+A 50-70 million parameter Arabic language model trained on philosophical and academic texts. This project demonstrates building a complete LLM pipeline from scratch, including data processing, tokenization, model architecture, training, and inference.
 
 ## Features
 
